@@ -1,0 +1,93 @@
+{
+    "19/04/2006": [
+        {
+            "Exercicios": "Supino Reto",
+            "Repetições": 3,
+            "Series": 12
+        },
+        {
+            "Exercicios": "Supino Inclinado",
+            "Repetições": 3,
+            "Series": 12
+        },
+        {
+            "Exercicios": "Agachamento",
+            "Repetições": 3,
+            "Series": 10
+        },
+        {
+            "Exercicios": "supino",
+            "Repetições": 12,
+            "Series": 3
+        }
+    ],
+    "18/05/2007": [
+        {
+            "Exercicios": "Supino Reto",
+            "Repetições": 3,
+            "Series": 12
+        },
+        {
+            "Exercicios": "Supino Inclinado",
+            "Repetições": 3,
+            "Series": 12
+        },
+        {
+            "Exercicios": "Agachamento",
+            "Repetições": 3,
+            "Series": 10
+        },
+        {
+            "Exercicios": "Altenado com Alteres",
+            "Repetições": 3,
+            "Series": 12
+        }
+    ],
+    "07/12/2026": [
+        {
+            "Exercicios": "supino",
+            "Repetições": 3,
+            "Series": 12
+        },
+        {
+            "Exercicios": "Supino",
+            "Repetições": 55,
+            "Series": 100
+        }
+    ],
+    "23/11/2026": [
+        {
+            "Exercicios": "Triceps pulley",
+            "Repetições": 8,
+            "Series": 3
+        }
+    ],
+    "05/12/2026": [
+        {
+            "Exercicios": "Supino",
+            "Repetições": 10,
+            "Series": 4
+        }
+    ],
+    "20/04/2006": [
+        {
+            "Exercicios": "remada alta",
+            "Repetições": 5,
+            "Series": 2
+        }
+    ],
+    "23/12/2026": [
+        {
+            "Exercicios": "Flexão",
+            "Repetições": 15,
+            "Series": 3
+        }
+    ],
+    "02/07/2026": [
+        {
+            "Exercicios": "Barra fixa",
+            "Repetições": 8,
+            "Series": 3
+        }
+    ]
+}
